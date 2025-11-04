@@ -1,0 +1,21 @@
+[project]
+name = "doctor-appointment-multi-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.121.0",
+    "ipykernel>=7.1.0",
+    "jupyter>=1.1.1",
+    "langchain-core>=1.0.2",
+    "langchain-groq>=1.0.0",
+    "langchain-openai>=1.0.1",
+    "langgraph>=1.0.2",
+    "pandas>=2.3.3",
+    "pydantic>=2.12.3",
+    "python-dotenv>=1.2.1",
+    "streamlit>=1.51.0",
+    "typing-extensions>=4.15.0",
+    "uvicorn>=0.38.0",
+]
